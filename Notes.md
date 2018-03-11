@@ -22,7 +22,7 @@ GET http://localhost:8080/surveyService/getQuestionWithAnswers/2
 GET http://localhost:8080/surveyService/analyseQuestionWithAllAnswers/2
 
 POST http://localhost:8080/surveyService/addAnswer?questionId=22
-{
+    {
 		"id": null,
 		"user": {
 			"id": 7,
@@ -32,5 +32,5 @@ POST http://localhost:8080/surveyService/addAnswer?questionId=22
 			"id": 24,
 			"value": "no"
 		}
-}
+    }
 

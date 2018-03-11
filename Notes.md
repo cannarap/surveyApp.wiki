@@ -23,7 +23,6 @@
 
 ### POST http://localhost:8080/surveyService/addQuestion?surveyName=testSurvey
 ### POST http://localhost:8080/surveyService/updateQuestion?surveyName=testSurvey
-### DELETE http://localhost:8080/surveyService/deleteQuestion/22
 ### Sample JSON
 {
 	"id": null,
@@ -41,9 +40,10 @@
 	}
 }
 
+### DELETE http://localhost:8080/surveyService/deleteQuestion/22
+
 ### POST http://localhost:8080/surveyService/addAnswer?questionId=22
 ### POST http://localhost:8080/surveyService/updateAnswer?questionId=22
-### DELETE http://localhost:8080/surveyService/delete/14
 ### Sample JSON
 {
 		"id": null,
@@ -57,7 +57,7 @@
 		}
 }
 
-
+### DELETE http://localhost:8080/surveyService/deleteAnswer/14
 
 
 

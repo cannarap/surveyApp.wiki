@@ -16,7 +16,7 @@
 * mvn spring-boot:run
 
 # Test Results
-URL
+## URL 
 GET http://localhost:8080/surveyService/getAllQuestions
 GET http://localhost:8080/surveyService/getQuestionWithAnswers/2
 GET http://localhost:8080/surveyService/analyseQuestionWithAllAnswers/2
@@ -24,7 +24,7 @@ GET http://localhost:8080/surveyService/analyseQuestionWithAllAnswers/2
 POST http://localhost:8080/surveyService/addQuestion?surveyName=testSurvey
 POST http://localhost:8080/surveyService/updateQuestion?surveyName=testSurvey
 POST http://localhost:8080/surveyService/deleteQuestion/22
-Sample JSON
+### Sample JSON
 {
 	"id": null,
 	"text": "did you pass the test",
@@ -44,7 +44,7 @@ Sample JSON
 POST http://localhost:8080/surveyService/addAnswer?questionId=22
 POST http://localhost:8080/surveyService/updateAnswer?questionId=22
 POST http://localhost:8080/surveyService/delete/14
-Sample JSON
+### Sample JSON
 {
 		"id": null,
 		"user": {
